@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence App",
+  "description": "A clean, responsive Weather Intelligence and Operational Planning dashboard that queries the Open-Meteo API for real-time and 7-day weather forecasting, generating dynamic operational advice and recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
